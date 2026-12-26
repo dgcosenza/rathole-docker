@@ -58,9 +58,17 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | --- | --- |
 | rathole | `0.5.0` |
 | Rust | `1.100.1` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Last verified build (UTC) | `pending` |
+| Compressed size (per arch) | `amd64: 33.3 MB, arm64: 33.7 MB` |
+| Last verified build (UTC) | `2026-12-26` |
+| Published multi-arch digest | `dgcosenza/rathole@sha256:0027b2fec14fdab105a88991e63c9d564c7f9befe66548719f4930efbfcec9d6` |
+| GHCR mirror | `ghcr.io/dgcosenza/rathole@sha256:0027b2fec14fdab105a88991e63c9d564c7f9befe66548719f4930efbfcec9d6` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rathole@sha256:0027b2fec14fdab105a88991e63c9d564c7f9befe66548719f4930efbfcec9d6` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-146838`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369` (+6 more in CI artifacts).
 <!-- versions:end -->
 
 ---
