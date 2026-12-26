@@ -1,0 +1,29 @@
+{
+  "image": "dgcosenza/rathole",
+  "upstream_name": "rathole-org/rathole",
+  "upstream_license": "Apache-2.0",
+  "packaging_license": "MIT",
+  "upstream_version": "0.5.0",
+  "changelog_version": "0.5.0",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "sizes_mb": {},
+  "signed": true,
+  "slsa_provenance": true,
+  "components": {
+    "rathole": "0.5.0",
+    "Rust": "1.100.1",
+    "Base OS": "Debian 13 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "",
+  "debian_version": "",
+  "build_date": "",
+  "built_at_utc": "",
+  "image_digest": "",
+  "ghcr_digest": "",
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}
