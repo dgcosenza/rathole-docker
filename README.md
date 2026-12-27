@@ -62,10 +62,10 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 33.3 MB, arm64: 33.7 MB` |
-| Last verified build (UTC) | `2026-12-26` |
-| Published multi-arch digest | `dgcosenza/rathole@sha256:0027b2fec14fdab105a88991e63c9d564c7f9befe66548719f4930efbfcec9d6` |
-| GHCR mirror | `ghcr.io/dgcosenza/rathole@sha256:0027b2fec14fdab105a88991e63c9d564c7f9befe66548719f4930efbfcec9d6` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rathole@sha256:0027b2fec14fdab105a88991e63c9d564c7f9befe66548719f4930efbfcec9d6` |
+| Last verified build (UTC) | `2026-12-27` |
+| Published multi-arch digest | `dgcosenza/rathole@sha256:0ab4b32ba14407f05f552d1bcb697d4ef26c7d836d049cf6d4e68cdbe9dca540` |
+| GHCR mirror | `ghcr.io/dgcosenza/rathole@sha256:0ab4b32ba14407f05f552d1bcb697d4ef26c7d836d049cf6d4e68cdbe9dca540` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rathole@sha256:0ab4b32ba14407f05f552d1bcb697d4ef26c7d836d049cf6d4e68cdbe9dca540` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
 
