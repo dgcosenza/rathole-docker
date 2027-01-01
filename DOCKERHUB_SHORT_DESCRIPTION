@@ -1,1 +1,1 @@
-Hardened multi-arch rathole Rust reverse proxy on Debian 13 (trixie-slim, rootless, 0 CVEs).
+rathole lightweight Rust NAT traversal reverse proxy (Noise/TLS). Rootless Debian 13, 0 CVEs.
