@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Web & Reverse Proxy):** Ultra-lightweight Rust NAT traversal reverse proxy for exposing services behind firewalls with low memory footprint, encrypted Noise/TLS tunnels, and hot config reload.
+
 A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [rathole](https://github.com/rathole-org/rathole) for lightweight, high-performance reverse proxy tunneling and secure NAT traversal. Compiled natively from official Rust source with updated dependencies, full TLS, Noise protocol, WebSocket, and hot-reload support, then copied into a minimal flattened runtime stage. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/rathole`](https://hub.docker.com/r/dgcosenza/rathole)
