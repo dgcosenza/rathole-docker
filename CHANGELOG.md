@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/rathole` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [0.5.0] - 2027-01-02
+
+### Automated Daily Build
+- Verified components: rathole `0.5.0`, Rust `1.101.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (17 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/rathole@sha256:14773ca5261bc8870d3773fa6a546042e3cabec114226b27d42e278fd5ebe08b` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [0.5.0] - 2027-01-01
 
 ### Automated Daily Build
